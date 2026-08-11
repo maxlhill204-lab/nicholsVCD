@@ -1,0 +1,10 @@
+{
+  "name": "rope-end",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.mjs",
+    "validate": "node validate.mjs",
+    "build": "node build.mjs"
+  }
+}
